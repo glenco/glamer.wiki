@@ -1,5 +1,6 @@
-*GLAMER* is in the form of a C++ library that can be linked into your code.  
-For instructions on installing and linking the library see the [[Installing GLAMER]] page.
+This page will guide you through the first steps of working with *GLAMER*.
+It is assumed that you have a working library linked with your project.
+If necessary, review the pages on [[Installing GLAMER]] and [[Using GLAMER in your project]] for further information before getting started.
 
 
 Read in Parameters
