@@ -20,8 +20,9 @@ Besides the dimensions of the map in number of pixels, the mass map must have th
                   The redshift of lens plans can be changed through the Lens class 
                   but in general it is better to have these set by the header information 
                   and leave it unchanged.
-    PHYSICALSIZE - This is the size of the map in degrees 
-    PIXELUNITS   - This is the mass units of the pixels in ????
+    PHYSICALSIZE - This is the size of the map in n the x-direction in degrees 
+    PIXELUNITS   - This is the mass units of the pixels in solar masses.  Factors of h 
+                  must be included.
 
 If the header is missing this information GLAMER will print a warning and then might pick default values appropriate for a particular set of simulations that have been used in the past.
 
