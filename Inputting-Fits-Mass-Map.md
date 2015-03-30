@@ -9,6 +9,10 @@ To input mass maps as lens planes you must set the fallowing two parameters in t
 
    pixelmaps_input_file   -  Path to density map(s) to be read in as main lens.  This can be a single map (*.fits) or a file with a list of fits files in which case it should not have the .fits suffix.
 
+In addition there is the optional parameter you can set the zero pad
+
+   pixelmap_padding_factor  - An integer that sets the factor by which the map is padded when doing FFTs.  The default is 4.
+
 ###Header keyword requirements:
 
 Besides the dimensions of the map in number of pixels, the mass map must have the following key words in its header to be read in.
