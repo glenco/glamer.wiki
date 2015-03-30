@@ -4,14 +4,17 @@ Lens planes in GLAMER can be input as fits maps.  There are two formats for thes
 
 To input mass maps as lens planes you must set the fallowing two parameters in the parameter file:
 
-   pixelmaps_on     1     -  This turns on the lensing by the planes.  They can be turned off by setting 
+   pixelmaps_on     1     -  This turns on the lensing by the planes.  They can be turned off by setting   
                              it to 0 or leaving the parameter out.  
 
-   pixelmaps_input_file   -  Path to density map(s) to be read in as main lens.  This can be a single map (*.fits) or a file with a list of fits files in which case it should not have the .fits suffix.
+   pixelmaps_input_file   -  Path to density map(s) to be read in as main lens.  This can be a   
+                             single map (*.fits) or a file with a list of fits files in which case   
+                             it should not have the .fits suffix.
 
 In addition there is the optional parameter you can set the zero pad
 
-   pixelmap_padding_factor  - An integer that sets the factor by which the map is padded when doing FFTs.  The default is 4.
+   pixelmap_padding_factor  - An integer that sets the factor by which the map is padded when doing                
+                              FFTs.  The default is 4.
 
 ###Header keyword requirements:
 
