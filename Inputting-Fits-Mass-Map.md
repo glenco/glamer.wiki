@@ -10,7 +10,7 @@ To input mass maps as lens planes you must set the fallowing two parameters in t
 
 In addition there is the optional parameter you can set the zero pad
 
-   **pixelmap_padding_factor** - An integer that sets the factor by which the map is padded when doing FFTs.  The default is 4.
+   **pixelmaps_padding_factor** - An integer that sets the factor by which the map is padded when doing FFTs.  The default is 4.
 
 ###Header keyword requirements:
 
