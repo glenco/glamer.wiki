@@ -1,0 +1,5 @@
+There will be one permanent branches, “master”. A developer should never make changes while this branch is checked out. To make changes checkout master then create a new branch with your initials in the name (ex “git branch -b rbm/fix_input_bug”). Then make all the changes you want. When you think you have something that is working push your branch to GitHub and make a pull request. When I give the ok we will merge it to master. Every once in a while when we think we have a stable version we will tag a release version.  The idea is not to add new features before they are stable and not include them in release versions until we are sure they are stable.
+
+Don't rebase anything, but your own feature branches. If you're not comfortable with rebasing don't do it.
+
+Developers outside the GLENCO group, but inside the GLAMER team can fork the projects and fallow the same procedure.  You just will need a member of the GLENCO group to approve your pull requests before they are merged into the master. 
