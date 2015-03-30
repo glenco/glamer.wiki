@@ -16,13 +16,21 @@ In addition there is the optional parameter you can set the zero pad
 
 Besides the dimensions of the map in number of pixels, the mass map must have the following key words in its header to be read in.
 
-    REDSHIFT    - This is the redshift of the mass sheet that is being entered.
-                  The redshift of lens plans can be changed through the Lens class 
-                  but in general it is better to have these set by the header information 
-                  and leave it unchanged.
     PHYSICALSIZE - This is the size of the map in n the x-direction in degrees 
     PIXELUNITS   - This is the mass units of the pixels in solar masses.  Factors of h 
                   must be included.
+
+The code then has several ways to set the distance to the lens plane.  It first searches for the key words
+
+    DLLOW, DLUP - These are the comoving angular size distances to the nearest and furthest 
+                   walls of the shell that has been extracted from a simulation.
+
+If those keywords are not found the code uses the redshift of the map set by
+
+    REDSHIFT or ZLENS  - This is the redshift of the mass sheet that is being entered.
+                  The redshift of lens plans can be changed through the Lens class 
+                  but in general it is better to have these set by the header information 
+                  and leave it unchanged.
 
 If the header is missing this information GLAMER will print a warning and then might pick default values appropriate for a particular set of simulations that have been used in the past.
 
