@@ -1,0 +1,17 @@
+Here are some frequently used git commands for reference
+
+- git branch [-r] -- list current [remote] branches
+- git checkout branchname -- check out existing branch (update in hg) 
+- git checkout -b branchname -- create and checkout a new branch
+- git fetch -p origin -- removes branches that are not on origin anymore
+- git push [-f] origin branchname -- push update of branch to origin, -f will force
+rebased version, If it has been rebase this will cause other people to have to override 
+the default pull
+- git branch -d branchname -- delete branch, this does not delete any change sets
+	 					only the name of the branch
+- git add filename -- stage file to be committed next time
+- git commit -- commit all files that have been added
+- git push origin branchname -- push branch to origin location (github for example)
+- git add -u  -- stage all tracked files in index
+- git commit -a  -- stages like git add -u and commits in one step
+- git checkout -t remote/branchname -- will create a local branch that tracks the remote branch and will check it out.  This is useful when someone else made a branch that you want to work with.
