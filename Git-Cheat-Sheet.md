@@ -1,6 +1,6 @@
 Here are some frequently used git commands for reference
 
-- git branch [-r] -- list current [remote] branches
+- `git branch [-r]` -- list current [remote] branches
 - git checkout branch name -- check out existing branch (update in hg) 
 - git checkout -b branch name -- create and checkout a new branch
 - git fetch -p origin -- removes branches that are not on origin anymore
