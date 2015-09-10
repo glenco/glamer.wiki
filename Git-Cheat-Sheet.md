@@ -16,4 +16,5 @@ the default pull
 - `git commit -a ` -- stages like git add -u and commits in one step
 - `git checkout -t remote/branchname` -- will create a local branch that tracks the remote branch and will check it out.  This is useful when someone else made a branch that you want to work with.
 - `git reset --hard ORIG_HEAD`  -- undo a rebase if nothing else has been done since then
-- `git push origin --delete branch name` -- deletes remote branch and its commits 
+- `git push origin -- delete branch name` -- deletes remote branch and its commits 
+- `git bisect ...` -- good for finding which commit introduced a bug
