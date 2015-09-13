@@ -18,3 +18,4 @@ the default pull
 - `git reset --hard ORIG_HEAD`  -- undo a rebase if nothing else has been done since then
 - `git push origin -- delete branch name` -- deletes remote branch and its commits 
 - `git bisect ...` -- good for finding which commit introduced a bug
+- `git clone git+ssh://username@metcalf1.bo.astro.it/Users/username/... MyName/` -- Using ssh to clone a repository
