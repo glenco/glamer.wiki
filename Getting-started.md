@@ -2,6 +2,7 @@ This page will guide you through the first steps of working with *GLAMER*.
 It is assumed that you have a working library linked with your project.
 If necessary, review the pages on [[Installing GLAMER]] and [[Using GLAMER in your project]] for further information before getting started.
 
+The full documentation of every class and function is at [GLAMER++](http://metcalf1.bo.astro.it/GLAMER++/html/).
 
 Read in Parameters
 ------------------
